@@ -1,0 +1,14 @@
+built: 2026-12-26T09:36:44+00:00
+sources: 157  ok: 135  dead: 22
+entries: 980622
+ips: 199243
+
+http         entries=279737   dupes=902094   sources=23/29 rejected=455
+https        entries=75617    dupes=111906   sources=20/24 rejected=14
+socks4       entries=160414   dupes=623560   sources=27/33 rejected=745
+socks5       entries=190929   dupes=871739   sources=33/35 rejected=332
+mix          entries=243748   dupes=62988    sources=18/18 rejected=270
+anonymous    entries=2510     dupes=266      sources=5/6 rejected=0
+elite        entries=3593     dupes=401      sources=5/7 rejected=0
+transparent  entries=531      dupes=32       sources=3/3 rejected=0
+no-ports     entries=23543    dupes=0        sources=1/2 rejected=0
